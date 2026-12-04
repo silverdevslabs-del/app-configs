@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "config": {
     "enabled": true,
     "notes": "Configuración maestra de House Ads remotos para las aplicaciones de Silver Devs Labs - Redirección oficial a StreamVoice: Tok"
@@ -48,7 +48,7 @@
     "timer_seconds": 15,
     "badge_text": "Oficial",
     "title": "StreamVoice: Tok Live Chat TTS",
-    "subtitle": "¡Nos mudamos! Continúa tus transmisiones en vivo sin interrupciones con la nueva app oficial optimizada y blindada.",
+    "subtitle": "¡Nos mudamos a StreamVoice: Tok! Si compraste Premium o Sin Anuncios de por vida, envíanos tu recibo de Google Play a silver.devs.labs@gmail.com para restaurar tu compra.",
     "image_url": "https://raw.githubusercontent.com/silverdevslabs-del/app-configs/main/assets/house_ad_banner_streamvoice_tok.webp?v=1",
     "target_url": "https://silverdevslabs-del.github.io/streamvoice-tok/",
     "cta_text": "Descargar Nueva App",
