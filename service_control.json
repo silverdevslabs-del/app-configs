@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "apps": {
+    "com.silver_devs_labs.streamvoicetok": {
+      "enabled": true,
+      "title": "Actualización Requerida",
+      "message": "Esta versión ha sido reemplazada por una nueva versión oficial en Google Play.",
+      "target_url": "https://play.google.com/store/apps/details?id=com.silver_devs_labs.streamvoicetok",
+      "cta_text": "Ir a Google Play"
+    }
+  }
+}
